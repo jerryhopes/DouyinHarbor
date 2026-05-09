@@ -1,0 +1,9 @@
+config.json
+selected.txt
+downloads/
+*.log
+__pycache__/
+*.pyc
+.vendor/
+audio/
+chrome-profile/

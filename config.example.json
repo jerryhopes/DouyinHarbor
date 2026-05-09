@@ -1,0 +1,17 @@
+{
+  "user_url": "",
+  "chrome_user_data_dir": "chrome-profile",
+  "download_dir": "downloads",
+  "audio_dir": "audio",
+  "scope": "all",
+  "selection_file": "selected.txt",
+  "export": "video-audio",
+  "audio_format": "m4a",
+  "max_items": 0,
+  "delay": 0.3,
+  "use_proxy": false,
+  "max_rounds": 180,
+  "stable_rounds": 12,
+  "scroll_pixels": 3600,
+  "delay_ms": 1600
+}
